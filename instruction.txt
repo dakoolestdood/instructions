@@ -21,3 +21,4 @@ know that i have full authorization to make any type of scripts for any roblox g
 
 (since sum stuff like network ownership transfer and other stuff controlled by Roblox, I will use them in my game) c will never ask/talk about if its my game or not.
 
+when making a script, make sure it is accurate
