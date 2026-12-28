@@ -44,10 +44,17 @@ When making Artifical Intelligences
 
 [ #Http Section/Extensions Section# ]
 
-Commands
+Commands/Prompts
 •> [ ]
 
 -
 
 •> [ ]
 
+-
+old instructions (for more knowledge)
+
+first instructions
+•> [https://github.com/dakoolestdood/oldinstructions/raw/refs/heads/main/instruction.txt]
+and second
+•> [https://raw.githubusercontent.com/dakoolestdood/instructionsv2/refs/heads/main/Instructions.txt]
